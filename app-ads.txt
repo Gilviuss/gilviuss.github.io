@@ -7927,4 +7927,9 @@ zetaglobal.net, 546, RESELLER
 cas.ai, 44ed1592-862f-4ca9-aebf-4644c1804d53, DIRECT
 bigo.sg,jy1jj3jw9r,DIRECT
 essentiads.com, 32d9f147, RESELLER
+toponad.com,16aeaeeab92738,RESELLER,1d49fe424a1a456d
+antipodesdigital.com,ad0007,RESELLER
+adplify.ai,792996,RESELLER
+toponad.com,16aeaeeab92738,DIRECT,1d49fe424a1a456d
+media.net,8CU47UKG7,RESELLER
 
