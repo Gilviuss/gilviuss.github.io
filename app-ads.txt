@@ -8057,3 +8057,10 @@ zetaglobal.net, 546, RESELLER
 cas.ai, 44ed1592-862f-4ca9-aebf-4644c1804d53, DIRECT
 bigo.sg,jy1jj3jw9r,DIRECT
 google.com, pub-9041187040625593, DIRECT, f08c47fec0942fa0
+google.com, pub-9041187040625593, DIRECT, f08c47fec0942fa0
+essentiads.com, 32d9f147, RESELLER
+toponad.com,16aeaeeab92738,RESELLER,1d49fe424a1a456d
+adplify.ai,792996,RESELLER
+toponad.com,16aeaeeab92738,DIRECT,1d49fe424a1a456d
+media.net,8CU47UKG7,RESELLER
+
